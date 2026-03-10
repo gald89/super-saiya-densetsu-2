@@ -1,4 +1,4 @@
-﻿# Dragon Ball Z: Super Saiya Densetsu 2 / The Legend of the Super Sayian 2
+# Dragon Ball Z: Super Saiya Densetsu 2 / The Legend of the Super Sayian 2
 
 This repository is a free, non-commercial fan project to build a browser remake and continuation of the classic Dragon Ball RPG line, starting with Dragon Ball Z III - Ressen Jinzōningen and expanding beyond it.
 
@@ -62,6 +62,11 @@ npm start
 Then open:
 
 `http://127.0.0.1:5173/`
+
+## Resources
+
+- **Sprites** – [The Spriters Resource: Dragon Ball Z Legend of the Super Saiyan (SNES JPN)](https://www.spriters-resource.com/snes/dragonballzlegendofthesupersaiyanjpn/)
+- **Game reference** – [Dragon Ball Z III: Ressen Jinzōningen (Dragon Ball Wiki)](https://dragonball.fandom.com/wiki/Dragon_Ball_Z_III:_Ressen_Jinz%C5%8Dningen)
 
 ## Fan Project Notice
 
