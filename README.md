@@ -38,6 +38,10 @@ The current build already includes a playable foundation:
 
 This is still an active work in progress. Parts of the content are complete, parts are placeholder, and the long-term saga coverage is still under construction.
 
+## Screenshot
+
+![Current in-game screenshot](assets/screenshot.png)
+
 ## Collaboration
 
 Contributions are welcome, especially in these areas:
